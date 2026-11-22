@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>出圖清單 — 真 AI 線上峰會</title>
+<style>
+body{font-family:"Noto Sans TC",system-ui,sans-serif;max-width:900px;margin:0 auto;padding:32px 20px;background:#FBF6EC;color:#22302B;font-size:20px;line-height:1.7}
+h1{font-size:32px;color:#0B4F4A}
+h2{font-size:24px;color:#0B4F4A;margin-top:36px}
+.card{background:#FFFDF7;border:1px solid #E7DCC6;border-radius:14px;padding:20px 22px;margin:18px 0}
+.meta{color:#5F6F69}
+pre{background:#0B4F4A;color:#EAF3F0;padding:18px;border-radius:12px;overflow:auto;font-size:16px;line-height:1.5}
+button{background:#0B4F4A;color:#fff;border:0;border-radius:999px;padding:10px 22px;font-size:18px;cursor:pointer;margin:4px 6px 4px 0}
+.prompt{white-space:pre-wrap;background:#F4EDDC;border-radius:10px;padding:14px 16px}
+</style>
+</head>
+<body>
+<h1>出圖清單 — 真 AI 線上峰會</h1>
+<p>這一頁的性質：真 AI 線上峰會的火力展示行銷頁，給想找顧問團隊的老闆看，想讓人一看就覺得這支團隊很強、很亮、值得上台。</p>
+<p>所以畫風選：明亮暖陽的扁平插畫，米白＋暖金＋深青，因為峰會要的是陽光、積極、值得信任的感覺，跟舊版黑色舞台完全反過來；三張圖同一個畫風、同一組主色，看起來像出自同一位作者。</p>
+<p><b>總共 3 張</b>（十六位顧問用真實照片，不在出圖清單裡）</p>
+<p><button onclick="copyAll()">一鍵複製整份清單</button></p>
+
+<div class="card" id="c-IMG-001">
+<h2>IMG-001 — 開場主視覺</h2>
+<p class="meta">對應區塊：開場主視覺 ｜ 類型：概念 ｜ 比例：16:9 ｜ 參考照片：無</p>
+<p>中文說明：陽光舞台上的十六張金椅，呼應十六位顧問的席次。</p>
+<div class="prompt" id="p-IMG-001">Wide bright flat illustration, warm morning sunlight streaming across a modern summit stage, a row of sixteen elegant empty golden chairs in a gentle arc facing the viewer, soft ivory and warm gold palette with deep teal accents, light wooden floor, subtle green plants at the sides, hopeful and energetic atmosphere, clean flat illustration with soft gradients, no people, no text, no letters, no numbers, no logos, no watermark.</div>
+<p><button onclick="copyOne('p-IMG-001')">複製這條指令</button></p>
+</div>
+
+<div class="card" id="c-IMG-002">
+<h2>IMG-002 — 差別在哪裡</h2>
+<p class="meta">對應區塊：差別在哪裡 ｜ 類型：概念 ｜ 比例：16:9 ｜ 參考照片：無</p>
+<p>中文說明：一個人走陡坡，對比一群人走陽光大路，講一個人單打獨鬥跟加入團隊的差別。</p>
+<div class="prompt" id="p-IMG-002">Bright warm flat illustration of a small business owner standing at a crossroads, one narrow lonely path going up a steep hill alone, the other path wide and sunlit with a team of diverse professionals walking together toward a bright city skyline, warm ivory and gold palette with deep teal accents, hopeful atmosphere, clean flat illustration with soft gradients, human figures small and simple with no detailed faces, no text, no letters, no numbers, no logos, no watermark.</div>
+<p><button onclick="copyOne('p-IMG-002')">複製這條指令</button></p>
+</div>
+
+<div class="card" id="c-IMG-003">
+<h2>IMG-003 — 上台徵選</h2>
+<p class="meta">對應區塊：上台徵選 ｜ 類型：概念 ｜ 比例：16:9 ｜ 參考照片：無</p>
+<p>中文說明：走上舞台，走向發光的門，呼應上台徵選的行動。</p>
+<div class="prompt" id="p-IMG-003">Bright warm flat illustration of a business owner stepping onto a sunlit stage toward a glowing doorway of light, golden light particles floating in the air, warm ivory and gold palette with deep teal accents, hopeful and celebratory atmosphere, clean flat illustration with soft gradients, one small human figure seen from behind with no detailed face, no text, no letters, no numbers, no logos, no watermark.</div>
+<p><button onclick="copyOne('p-IMG-003')">複製這條指令</button></p>
+</div>
+
+<h2>JSON 陣列</h2>
+<pre id="json">[
+  {
+    "id": "IMG-001",
+    "file": "images/IMG-001.webp",
+    "section": "開場主視覺",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Wide bright flat illustration, warm morning sunlight streaming across a modern summit stage, a row of sixteen elegant empty golden chairs in a gentle arc facing the viewer, soft ivory and warm gold palette with deep teal accents, light wooden floor, subtle green plants at the sides, hopeful and energetic atmosphere, clean flat illustration with soft gradients, no people, no text, no letters, no numbers, no logos, no watermark.",
+    "caption": "陽光舞台上的十六張金椅",
+    "alt": "陽光灑進舞台，十六張金椅一字排開"
+  },
+  {
+    "id": "IMG-002",
+    "file": "images/IMG-002.webp",
+    "section": "差別在哪裡",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Bright warm flat illustration of a small business owner standing at a crossroads, one narrow lonely path going up a steep hill alone, the other path wide and sunlit with a team of diverse professionals walking together toward a bright city skyline, warm ivory and gold palette with deep teal accents, hopeful atmosphere, clean flat illustration with soft gradients, human figures small and simple with no detailed faces, no text, no letters, no numbers, no logos, no watermark.",
+    "caption": "一個人走陡坡，對比一群人走陽光大路",
+    "alt": "岔路口，一條陡峭小路，一條陽光大道"
+  },
+  {
+    "id": "IMG-003",
+    "file": "images/IMG-003.webp",
+    "section": "上台徵選",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Bright warm flat illustration of a business owner stepping onto a sunlit stage toward a glowing doorway of light, golden light particles floating in the air, warm ivory and gold palette with deep teal accents, hopeful and celebratory atmosphere, clean flat illustration with soft gradients, one small human figure seen from behind with no detailed face, no text, no letters, no numbers, no logos, no watermark.",
+    "caption": "走上舞台，走向發光的門",
+    "alt": "一個人走向舞台上發光的拱門"
+  }
+]</pre>
+<script>
+function copyOne(id){ navigator.clipboard.writeText(document.getElementById(id).innerText); }
+function copyAll(){ navigator.clipboard.writeText(document.getElementById('json').innerText); }
+</script>
+</body>
+</html>

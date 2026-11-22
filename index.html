@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>真 AI 線上峰會 — 真 AI 線上團隊．商業導師席</title>
+<meta name="description" content="真 AI 線上峰會：十六位顧問，一整套團隊技能。這裡沒有競爭，卻能讓您擁有無與倫比的商務競爭力。點進去，就能認識每一位顧問。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="真 AI 線上峰會 — 真 AI 線上團隊">
+<meta property="og:description" content="十六位顧問，一整套團隊技能。點進去，就能認識每一位顧問。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBF6EC; --paper:#FFFDF7; --ink:#22302B; --muted:#5F6F69;
+  --teal:#0B4F4A; --teal2:#0E5A5A; --gold:#C19A2E; --gold2:#A67C1A;
+  --line:#E7DCC6; --card:#FFFFFF; --shadow:0 10px 30px rgba(11,79,74,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;font-size:22px;line-height:1.75;overflow-x:clip}
+img{height:auto;max-width:100%;display:block}
+a{color:var(--teal2)}
+section[id]{scroll-margin-top:84px}
+h1,h2,h3{line-height:1.25;margin:0}
+.wrap{max-width:1280px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:20px;font-weight:700;letter-spacing:.14em;color:var(--gold2);text-transform:uppercase}
+.btn{display:inline-block;background:var(--teal);color:#fff;font-size:22px;font-weight:700;padding:14px 30px;border-radius:999px;text-decoration:none;border:2px solid var(--teal)}
+.btn:hover{background:var(--teal2)}
+.btn.ghost{background:transparent;color:var(--teal)}
+.btn.ghost:hover{background:rgba(11,79,74,.08)}
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(251,246,236,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:1280px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:20px}
+.brand{font-size:24px;font-weight:900;color:var(--teal);text-decoration:none;white-space:nowrap}
+.brand small{font-size:20px;font-weight:700;color:var(--gold2)}
+.nav-links{margin-left:auto;display:flex;gap:26px;align-items:center}
+.nav-links a{font-size:20px;font-weight:500;color:var(--ink);text-decoration:none;white-space:nowrap}
+.nav-links a:hover{color:var(--teal2)}
+.nav-cta{font-size:20px;font-weight:700;background:var(--teal);color:#fff;padding:10px 22px;border-radius:999px;text-decoration:none;white-space:nowrap}
+/* hero */
+.hero{padding:72px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font-size:76px;font-weight:900;color:var(--teal);letter-spacing:.02em}
+.hero h1 .hl{color:var(--gold2)}
+.hero .sub{font-size:30px;font-weight:700;line-height:1.5;margin:22px 0 14px}
+.hero .lead{font-size:22px;color:var(--muted);margin:0 0 26px}
+.hero .cta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.host{display:flex;align-items:center;gap:14px;margin-top:30px;padding-top:22px;border-top:1px solid var(--line)}
+.host img{width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid var(--gold)}
+.host .who{font-size:20px;line-height:1.5}
+.host .who b{font-size:22px}
+.hero-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-img img{width:100%;aspect-ratio:16/9;object-fit:cover}
+/* stats */
+.stats{background:var(--teal);color:#fff}
+.stats-inner{max-width:1280px;margin:0 auto;padding:44px 24px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.stat .count{font-size:112px;font-weight:900;line-height:1.1;color:#fff}
+.stat .count span{font-size:inherit}
+.stat .unit{font-size:28px;font-weight:700;color:#F3D98B}
+.stat .lbl{font-size:20px;color:#D8E8E4;margin-top:4px}
+/* team */
+.team{padding:76px 0 30px}
+.team h2{font-size:52px;font-weight:900;color:var(--teal)}
+.team .intro{font-size:22px;color:var(--muted);margin:14px 0 34px;max-width:900px}
+.grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:18px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 4px 14px rgba(11,79,74,.06);transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(11,79,74,.16)}
+.card .ph{display:block;aspect-ratio:3/4;overflow:hidden;background:#EFE7D3}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .nm{display:block;font-size:22px;font-weight:900;padding:12px 12px 0;line-height:1.35;word-break:keep-all}
+.card .fd{display:block;font-size:20px;color:var(--muted);padding:2px 12px 14px;line-height:1.45}
+.team-note{font-size:20px;color:var(--muted);margin:26px 0 0}
+/* why */
+.why{padding:76px 0}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.why h2{font-size:52px;font-weight:900;color:var(--teal)}
+.why p{font-size:22px;margin:18px 0 0}
+.why p b{color:var(--teal2)}
+.why-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.why-img img{width:100%;aspect-ratio:16/9;object-fit:cover}
+/* apply */
+.apply{padding:76px 0 84px}
+.apply-box{background:var(--paper);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.apply-img img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.apply-body{padding:44px 44px 48px}
+.apply-body h2{font-size:52px;font-weight:900;color:var(--teal)}
+.apply-body .lead{font-size:22px;color:var(--muted);margin:14px 0 30px;max-width:860px}
+form.apply-form{display:grid;grid-template-columns:1fr 1fr;gap:20px 24px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1/-1}
+.field label{font-size:20px;font-weight:700}
+.field label .req{color:#B3261E}
+.field input,.field select,.field textarea{font-size:22px;font-family:inherit;padding:14px 16px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);width:100%}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--teal)}
+.field textarea{min-height:150px;resize:vertical}
+.seatpick{display:grid;grid-template-columns:repeat(4,1fr);gap:10px 16px}
+.seatpick label{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:500;border:2px solid var(--line);border-radius:12px;padding:10px 14px;cursor:pointer;background:#fff}
+.seatpick input{width:22px;height:22px;accent-color:var(--teal);flex:none}
+.form-err{display:none;color:#B3261E;font-size:20px;font-weight:700}
+.form-ok{display:none;text-align:center;padding:20px 0 6px}
+.form-ok h3{font-size:36px;font-weight:900;color:var(--teal)}
+.form-ok p{font-size:22px;color:var(--muted)}
+/* footer */
+footer{background:var(--teal);color:#EAF3F0;padding:44px 0 34px;text-align:center}
+footer .copy{font-size:20px;color:#CFE3DE;margin:0 0 18px}
+.credit{display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:center;font-size:20px;line-height:1.7}
+.credit a{color:#F3D98B;text-decoration:none}
+.credit a:hover{text-decoration:underline}
+@media (max-width:1100px){
+  .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+  .hero h1{font-size:60px}
+  .stat .count{font-size:84px}
+  .why-grid{grid-template-columns:1fr;gap:32px}
+  .seatpick{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:860px){
+  body{font-size:20px}
+  .nav-inner{gap:12px;padding:12px 16px}
+  .brand small{display:none}
+  .nav-cta{padding:8px 16px}
+  .nav-links a{display:none}
+  .hero{padding:48px 0 40px}
+  .hero h1{font-size:48px}
+  .hero .sub{font-size:26px}
+  .team h2,.why h2,.apply-body h2{font-size:40px}
+  .stats-inner{grid-template-columns:repeat(2,1fr);gap:28px 12px}
+  .stat .count{font-size:64px}
+  .stat .unit{font-size:22px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .card .nm{font-size:20px}
+  .card .fd{font-size:20px}
+  .apply-body{padding:30px 22px 34px}
+  form.apply-form{grid-template-columns:1fr}
+  .seatpick{grid-template-columns:1fr 1fr}
+  .btn{font-size:20px}
+}
+</style>
+</head>
+<body id="top">
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" id="brandTop" href="#">真 AI 線上峰會 <small>真 AI 線上團隊</small></a>
+    <nav class="nav-links">
+      <a href="#team">顧問陣容</a>
+      <a href="#why">差別在哪裡</a>
+      <a href="#apply">上台徵選</a>
+    </nav>
+    <a class="nav-cta" href="#apply">提交事業現況</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">真 AI 線上團隊 · 2026 商業導師席公開徵選</p>
+      <h1>真 AI<br><span class="hl">線上峰會</span></h1>
+      <p class="sub">十六位顧問，一整套團隊技能。<br>這裡沒有競爭，卻能讓您擁有無與倫比的商務競爭力。</p>
+      <p class="lead">從搜尋行銷、媒體曝光、在地行銷，到資本與商業模式、數位轉型、協會與政府補助、AI 落地、音樂藝文——十六位顧問，覆蓋你事業需要的每一種戰力。點進去，就能認識每一位。</p>
+      <div class="cta-row">
+        <a class="btn" href="#team">看看 16 位顧問</a>
+        <a class="btn ghost" href="#apply">提交我的事業現況</a>
+      </div>
+      <div class="host">
+        <img src="images/coachwu.webp" alt="大樹教練" width="72" height="72">
+        <p class="who"><b>主揪：<a href="https://event.bymyway.com/curated/coachwu/" target="_blank" rel="noopener">大樹教練</a></b><br>大樹教育顧問創辦人 · 海餅乾俱樂部創辦人</p>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img data-slot="IMG-001" src="images/IMG-001.webp" alt="陽光灑進舞台，十六張金椅一字排開">
+    </div>
+  </div>
+</section>
+
+<section class="stats" aria-label="重點數字">
+  <div class="stats-inner">
+    <div class="stat"><div class="count"><span class="num" data-to="16">16</span></div><div class="unit">位顧問</div><div class="lbl">每一位都有個人品牌頁</div></div>
+    <div class="stat"><div class="count"><span class="num" data-to="11">11</span></div><div class="unit">種專業領域</div><div class="lbl">從行銷到資本、AI 到藝文</div></div>
+    <div class="stat"><div class="count"><span class="num" data-to="50">50</span></div><div class="unit">週 · 每週見面</div><div class="lbl">問題還熱著的時候就能問</div></div>
+    <div class="stat"><div class="count"><span class="num" data-to="1">1</span></div><div class="unit">整套團隊技能</div><div class="lbl">裝進你的事業裡</div></div>
+  </div>
+</section>
+
+<section class="team" id="team">
+  <div class="wrap">
+    <p class="eyebrow">火力展示</p>
+    <h2>顧問陣容 · 十六位顧問</h2>
+    <p class="intro">姓名、專業席次、個人品牌頁，全部攤開在這裡。不藏、不賣關子——點進去認識他，看完再決定要不要上台。</p>
+    <div class="grid">
+      <a class="card" href="https://event.bymyway.com/curated/lianchiyu/" target="_blank" rel="noopener"><span class="ph"><img src="images/lian-qiyou.webp" alt="連啓佑" loading="lazy"></span><span class="nm">連啓佑</span><span class="fd">搜尋行銷與 SEO／GEO</span></a>
+      <a class="card" href="https://event.bymyway.com/curated/qiu-yurong-muse/" target="_blank" rel="noopener"><span class="ph"><img src="images/qiu-yurong-v2.webp" alt="邱裕榮" loading="lazy"></span><span class="nm">邱裕榮</span><span class="fd">媒體曝光與公關資源</span></a>
+      <a class="card" href="https://event.bymyway.com/curated/shi-zheng-yi/" target="_blank" rel="noopener"><span class="ph"><img src="images/shi-zhengyi.webp" alt="施正益" loading="lazy"></span><span class="nm">施正益</span><span class="fd">在地行銷與 Google 地圖優化</span></a>
+      <a class="card" href="https://event.bymyway.com/curated/jacky-brand/" target="_blank" rel="noopener"><span class="ph"><img src="images/gu-hanjun.webp" alt="顧瀚鈞 Jacky" loading="lazy"></span><span class="nm">顧瀚鈞 Jacky</span><span class="fd">資本、財務與募資</span></a>
+      <a class="card" href="https://event.bymyway.com/curated/kunting/" target="_blank" rel="noopener"><span class="ph"><img src="images/zou-kunting.webp" alt="鄒昆廷" loading="lazy"></span><span class="nm">鄒昆廷</span><span class="fd">數位轉型與企業診斷</span></a>
+      <a class="card" href="https://event.bymyway.com/curated/lee-chungmin/" target="_blank" rel="noopener"><span class="ph"><img src="images/li-zhongmin.webp" alt="李中閔" loading="lazy"></span><span class="nm">李中閔</span><span class="fd">協會運作與社區型政府補助</span></a>
+      <a class="card" href="https://event.bymyway.com/curated/wang-xiali/" target="_blank" rel="noopener"><span class="ph"><img src="images/wang-xiali.webp" alt="王夏儷" loading="lazy"></span><span class="nm">王夏儷</span><span class="fd">音樂教育與藝文產業</span></a>
+      <a class="card" href="https://event.bymyway.com/curated/lingyushun/" target="_blank" rel="noopener"><span class="ph"><img src="images/ling-yushun.webp" alt="凌榆舜" loading="lazy"></span><span class="nm">凌榆舜</span><span class="fd">AI 落地與企業轉型</span></a>
+      <a class="card" href="https://event.bymyway.com/curated/charles-lin/" target="_blank" rel="noopener"><span class="ph"><img src="images/charles-lin.webp" alt="林家旭" loading="lazy"></span><span class="nm">林家旭</span><span class="fd">品牌與商業策略</span></a>
+      <a class="card" href="https://event.bymyway.com/curated/drsoonlin/" target="_blank" rel="noopener"><span class="ph"><img src="images/drsoonlin.webp" alt="孫林宏証" loading="lazy"></span><span class="nm">孫林宏証</span><span class="fd">教育與人才培育</span></a>
+      <a class="card" href="https://event.bymyway.com/curated/liu-huihua/" target="_blank" rel="noopener"><span class="ph"><img src="images/liu-huihua.webp" alt="劉惠華 博士" loading="lazy"></span><span class="nm">劉惠華 博士</span><span class="fd">品牌與商業策略</span></a>
+      <a class="card" href="https://event.bymyway.com/curated/patrick-chu/" target="_blank" rel="noopener"><span class="ph"><img src="images/patrick-chu.webp" alt="朱元中" loading="lazy"></span><span class="nm">朱元中</span><span class="fd">永續與產業創新</span></a>
+      <a class="card" href="https://event.bymyway.com/curated/lidie/" target="_blank" rel="noopener"><span class="ph"><img src="images/lidie.webp" alt="張麗蝶" loading="lazy"></span><span class="nm">張麗蝶</span><span class="fd">永續與產業創新</span></a>
+      <a class="card" href="https://event.bymyway.com/curated/zhu-zhicheng/" target="_blank" rel="noopener"><span class="ph"><img src="images/zhu-zhicheng.webp" alt="朱志成" loading="lazy"></span><span class="nm">朱志成</span><span class="fd">品牌與商業策略</span></a>
+      <a class="card" href="https://event.bymyway.com/curated/zhang-jiaren/" target="_blank" rel="noopener"><span class="ph"><img src="images/zhang-jiaren.webp" alt="張嘉仁" loading="lazy"></span><span class="nm">張嘉仁</span><span class="fd">品牌與商業策略</span></a>
+      <a class="card" href="https://event.bymyway.com/curated/li-wen-cai/" target="_blank" rel="noopener"><span class="ph"><img src="images/li-wen-cai.webp" alt="李文財" loading="lazy"></span><span class="nm">李文財</span><span class="fd">品牌與商業策略</span></a>
+    </div>
+    <p class="team-note">這十六位顧問是公開的。你想自己找到他們、私下約一次諮詢，完全沒問題，我們不擋。差別在後面那一段。</p>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap why-grid">
+    <div>
+      <p class="eyebrow">差別在哪裡</p>
+      <h2>你要的是見一次面，<br>還是一整年相處的機會？</h2>
+      <p>一次諮詢，能解一個問題。但你的事業不是只有一個問題——它是一連串接著來的問題：這個月是定價，下個月是人，再下個月是現金流。</p>
+      <p>成為這支團隊的一員，你拿到的不是一次諮詢，是<b>一年五十週、每週都能坐下來跟顧問對話的位置</b>。問題還熱著的時候就能問，做完一輪回來還能繼續修。時間一拉長，差距就不是一點點。</p>
+      <p>到那個時候，你會的就不只是你自己那一項技能——你等於把<b>一整個團隊的技能，裝進你的事業裡</b>。</p>
+    </div>
+    <div class="why-img">
+      <img data-slot="IMG-002" src="images/IMG-002.webp" alt="岔路口，一條陡峭小路，一條陽光大道">
+    </div>
+  </div>
+</section>
+
+<section class="apply" id="apply">
+  <div class="wrap">
+    <div class="apply-box">
+      <div class="apply-img">
+        <img data-slot="IMG-003" src="images/IMG-003.webp" alt="一個人走向舞台上發光的拱門">
+      </div>
+      <div class="apply-body">
+        <p class="eyebrow">上台徵選</p>
+        <h2>提交你的事業現況</h2>
+        <p class="lead">你的想法，就是你的作品。你想用什麼形式來展現，是你的自由。不必寫成商業計畫書——你在做什麼、卡在哪裡、想突破什麼，講清楚就好。我們會把資料送到你選的顧問面前，由他決定要不要為你轉身。</p>
+        <form class="apply-form" id="applyForm" data-works-form="zhen-ai-summit" novalidate>
+          <div class="field"><label for="fName">姓名 <span class="req">*</span></label><input id="fName" name="姓名" required autocomplete="name"></div>
+          <div class="field"><label for="fCompany">公司或品牌名稱 <span class="req">*</span></label><input id="fCompany" name="公司或品牌" required autocomplete="organization"></div>
+          <div class="field"><label for="fContact">聯絡方式（手機或 Email） <span class="req">*</span></label><input id="fContact" name="聯絡方式" required autocomplete="email"></div>
+          <div class="field"><label for="fIndustry">產業 <span class="req">*</span></label>
+            <select id="fIndustry" name="產業" required>
+              <option value="">請選擇</option>
+              <option>餐飲與食品</option><option>零售與通路</option><option>製造業</option>
+              <option>營建與工程</option><option>專業服務</option><option>醫美與健康</option>
+              <option>教育與培訓</option><option>電商與網路</option><option>科技與軟體</option>
+              <option>金融與保險</option><option>房地產</option><option>其他</option>
+            </select>
+          </div>
+          <div class="field full"><label for="fStory">你的事業現在卡在哪裡？ <span class="req">*</span></label><textarea id="fStory" name="事業現況" required placeholder="不必寫得漂亮。講清楚你在做什麼、目前最讓你頭痛的是什麼、你希望一年後變成什麼樣子，就夠了。"></textarea></div>
+          <div class="field full"><label>你希望哪幾位顧問為你轉身？（可複選，也可以不選）</label>
+            <div class="seatpick">
+              <label><input type="checkbox" name="希望轉身的顧問" value="連啓佑">連啓佑</label>
+              <label><input type="checkbox" name="希望轉身的顧問" value="邱裕榮">邱裕榮</label>
+              <label><input type="checkbox" name="希望轉身的顧問" value="施正益">施正益</label>
+              <label><input type="checkbox" name="希望轉身的顧問" value="顧瀚鈞">顧瀚鈞</label>
+              <label><input type="checkbox" name="希望轉身的顧問" value="鄒昆廷">鄒昆廷</label>
+              <label><input type="checkbox" name="希望轉身的顧問" value="李中閔">李中閔</label>
+              <label><input type="checkbox" name="希望轉身的顧問" value="王夏儷">王夏儷</label>
+              <label><input type="checkbox" name="希望轉身的顧問" value="凌榆舜">凌榆舜</label>
+              <label><input type="checkbox" name="希望轉身的顧問" value="林家旭">林家旭</label>
+              <label><input type="checkbox" name="希望轉身的顧問" value="孫林宏証">孫林宏証</label>
+              <label><input type="checkbox" name="希望轉身的顧問" value="劉惠華">劉惠華</label>
+              <label><input type="checkbox" name="希望轉身的顧問" value="朱元中">朱元中</label>
+              <label><input type="checkbox" name="希望轉身的顧問" value="張麗蝶">張麗蝶</label>
+              <label><input type="checkbox" name="希望轉身的顧問" value="朱志成">朱志成</label>
+              <label><input type="checkbox" name="希望轉身的顧問" value="張嘉仁">張嘉仁</label>
+              <label><input type="checkbox" name="希望轉身的顧問" value="李文財">李文財</label>
+            </div>
+          </div>
+          <div class="field"><label for="fSlot">三十分鐘面談的時段偏好 <span class="req">*</span></label>
+            <select id="fSlot" name="時段偏好" required>
+              <option value="">請選擇</option>
+              <option>平日上午</option><option>平日下午</option><option>平日晚上</option>
+              <option>週六上午</option><option>週六下午</option>
+            </select>
+          </div>
+          <div class="field"><label>&nbsp;</label><button class="btn" type="submit" style="width:100%">送出，我要上台</button></div>
+          <p class="form-err full" id="formErr">還有必填欄位沒填，請檢查後再送出。</p>
+        </form>
+        <div class="form-ok" id="formOk">
+          <h3>收到！資料已經送出。</h3>
+          <p>我們會把你的事業現況送到你選的顧問面前。幫得上忙、也願意投入時間的人，會主動為你轉身；沒轉身的就是沒轉身，我們不硬湊。轉身之後，你可以選一位談三十分鐘——這三十分鐘不推銷、不報價，只解你手上那個問題。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="copy">真 AI 線上團隊 © 2026</p>
+    <div class="credit">
+      <span>本網頁由 MUSE AI 製作</span>
+      <span>出品人 <a href="https://www.bymyway.com/" target="_blank" rel="noopener">大樹教練</a></span>
+      <span>友善連結 <a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">榮樹下</a></span>
+      <span><a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">顧問師天團・人才軍火庫</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* 導覽品牌回頂 */
+document.getElementById('brandTop').addEventListener('click',function(e){
+  e.preventDefault();
+  window.scrollTo({top:0,behavior:'smooth'});
+  setTimeout(function(){ if(window.scrollY>2){ window.scrollTo({top:0,behavior:'instant'}); } },700);
+});
+/* 重點數字 1.6 秒跳動 */
+(function(){
+  var done=false;
+  function run(){
+    if(done) return; done=true;
+    document.querySelectorAll('.num').forEach(function(el){
+      var to=parseInt(el.getAttribute('data-to'),10)||0;
+      var start=null;
+      function step(ts){
+        if(!start) start=ts;
+        var p=Math.min((ts-start)/1600,1);
+        el.textContent=Math.round(to*p);
+        if(p<1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  var box=document.querySelector('.stats');
+  if(!box) return;
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(en){ if(en.isIntersecting){ run(); io.disconnect(); } });
+    },{threshold:.3});
+    io.observe(box);
+  } else { run(); }
+})();
+/* 表單：必填檢查＋成功畫面 */
+document.getElementById('applyForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var form=this, ok=true;
+  form.querySelectorAll('[required]').forEach(function(f){
+    if(!f.value || !String(f.value).trim()){ ok=false; f.style.borderColor='#B3261E'; }
+    else { f.style.borderColor=''; }
+  });
+  var err=document.getElementById('formErr');
+  if(!ok){ err.style.display='block'; return; }
+  err.style.display='none';
+  form.style.display='none';
+  document.getElementById('formOk').style.display='block';
+  document.getElementById('formOk').scrollIntoView({behavior:'smooth',block:'center'});
+});
+</script>
+</body>
+</html>
