@@ -335,21 +335,67 @@ document.getElementById('brandTop').addEventListener('click',function(e){
     io.observe(box);
   } else { run(); }
 })();
-/* 表單：必填檢查＋成功畫面 */
-document.getElementById('applyForm').addEventListener('submit',function(e){
-  e.preventDefault();
-  var form=this, ok=true;
-  form.querySelectorAll('[required]').forEach(function(f){
-    if(!f.value || !String(f.value).trim()){ ok=false; f.style.borderColor='#B3261E'; }
-    else { f.style.borderColor=''; }
-  });
+/* 表單：必填檢查＋成功畫面（串接點：照舊版做法，送到 event.bymyway.com 報名資料庫＋即時通知） */
+(function(){
+  var form=document.getElementById('applyForm');
   var err=document.getElementById('formErr');
-  if(!ok){ err.style.display='block'; return; }
-  err.style.display='none';
-  form.style.display='none';
-  document.getElementById('formOk').style.display='block';
-  document.getElementById('formOk').scrollIntoView({behavior:'smooth',block:'center'});
-});
+  form.querySelectorAll('[required]').forEach(function(f){
+    f.addEventListener('input',function(){
+      if(f.value && String(f.value).trim()){ f.style.borderColor=''; }
+      var allOk=true;
+      form.querySelectorAll('[required]').forEach(function(g){ if(!g.value||!String(g.value).trim()) allOk=false; });
+      if(allOk) err.style.display='none';
+    });
+  });
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var ok=true;
+    form.querySelectorAll('[required]').forEach(function(f){
+      if(!f.value || !String(f.value).trim()){ ok=false; f.style.borderColor='#B3261E'; }
+      else { f.style.borderColor=''; }
+    });
+    if(!ok){ err.textContent='還有必填欄位沒填，請檢查後再送出。'; err.style.display='block'; return; }
+    err.style.display='none';
+    var fd=new FormData(form);
+    var contactRaw=(fd.get('聯絡方式')||'').trim();
+    var isPhone=/^09\d{8}$/.test(contactRaw.replace(/[-\s]/g,''));
+    var picked=fd.getAll('希望轉身的顧問');
+    var payload={
+      slug:'zhen-ai-summit',
+      name:(fd.get('姓名')||'').trim(),
+      phone:isPhone?contactRaw:'',
+      email:!isPhone?contactRaw:'',
+      company:(fd.get('公司或品牌')||'').trim(),
+      note:[
+        fd.get('事業現況')?'【事業現況】'+fd.get('事業現況'):'',
+        fd.get('產業')?'產業：'+fd.get('產業'):'',
+        fd.get('時段偏好')?'時段偏好：'+fd.get('時段偏好'):'',
+        '希望轉身導師：'+(picked.join('、')||'不指定，交給導師判斷')
+      ].filter(Boolean).join('\n'),
+      source:'event.bymyway.com/curated/zhen-ai-summit'
+    };
+    var btn=form.querySelector('button[type="submit"]');
+    if(btn){ btn.disabled=true; btn.textContent='送出中...'; }
+    fetch('https://event.bymyway.com/api/register',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)})
+    .then(function(r){ return r.json().then(function(j){ return {ok:r.ok,j:j}; }); })
+    .then(function(res){
+      if(res.j && res.j.ok){
+        form.style.display='none';
+        document.getElementById('formOk').style.display='block';
+        document.getElementById('formOk').scrollIntoView({behavior:'smooth',block:'center'});
+      } else {
+        err.textContent='送出失敗，請稍後再試或直接聯絡大樹教練。';
+        err.style.display='block';
+        if(btn){ btn.disabled=false; btn.textContent='送出，我要上台'; }
+      }
+    })
+    .catch(function(){
+      err.textContent='網路連線失敗，請稍後再試。';
+      err.style.display='block';
+      if(btn){ btn.disabled=false; btn.textContent='送出，我要上台'; }
+    });
+  });
+})();
 </script>
 </body>
 </html>
